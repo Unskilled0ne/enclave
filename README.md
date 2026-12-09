@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `enclave` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # enclave
 
 **Session cookies scoped to one host, not a whole domain tree — cross-subdomain cookie leakage proven blocked both ways in CI.**
